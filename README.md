@@ -59,4 +59,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Preethu26/LeetCodeProblems/tree/master/0069-sqrtx) |
+## Database
+|  |
+| ------- |
+| [0577-employee-bonus](https://github.com/Preethu26/LeetCodeProblems/tree/master/0577-employee-bonus) |
 <!---LeetCode Topics End-->
